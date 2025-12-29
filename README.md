@@ -1,0 +1,1 @@
+EmployeePortal is a web application built using ASP.NET that helps organizations manage their employees easily. It allows adding, viewing, and updating employee information, tracking departments, and simplifying daily HR tasks
